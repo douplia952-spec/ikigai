@@ -15,3 +15,5 @@ body{background:radial-gradient(ellipse at 8% 0%,#edc9bc 0,transparent 32%),radi
 
 /* Editorial pass: use the daily screen as a practical dashboard. */
 .label5:empty,.artcaption:empty,.card .note:empty,.scrollcard .note:empty,.smallhint:empty{display:none}.scene5.has-art .scene-copy{padding-top:12px;padding-bottom:14px}.scene5.has-art .scene-copy h2{margin-bottom:3px}.dailyitem .actions{gap:6px;flex-wrap:wrap}.dailyitem .actions button{min-height:44px}.choice5 button:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid #3e644d;outline-offset:3px}.longtext{line-height:1.55}.portraitstrip button{min-height:44px}
+
+.progress-real h3{margin:4px 0}.progress-real .row>strong{font-size:22px;color:#365b43}.progress-real .actions{flex-wrap:wrap}.dailyitem .pill{align-self:center}.metricgrid .tile{min-height:76px}
